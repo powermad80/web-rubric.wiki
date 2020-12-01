@@ -9,5 +9,5 @@
 |5. PPT Slideshow                         |      |
 |6. Self Assessments                      |      |
 |7. Professional Biographies              |      |
-|8. Budget                                |      |
+|8. [Budget](https://github.com/powermad80/web-rubric/wiki/Budget)                                |      |
 |9. Appendix                              |      |
