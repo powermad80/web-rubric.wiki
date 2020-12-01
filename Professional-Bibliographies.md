@@ -1,4 +1,3 @@
-# Professional Biography
 ### Hannah Dubusker
 Hannah Dubusker is a senior Computer Science student attending the University of Cincinnati, expected to graduate in May 2021. She is experienced with maintaining and developing desktop application and web-based solutions for clients, as well as troubleshooting and maintaining existing solutions.
 ## Contact Information
@@ -32,9 +31,7 @@ Hannah is seeking to develop a web application that can be hosted independently 
 
 
 
-# Professional Biography
-
-
+# Rohan Kapoor
 ## Contact Information
 
 __First Name:__ Rohan
