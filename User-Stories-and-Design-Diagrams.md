@@ -10,3 +10,14 @@
 * As a student, I want to be able to view my graded rubric for a given project submission, to review and learn from how my work was judged.
 
 ### Design Diagrams
+
+Level 0
+![](https://github.com/powermad80/web-rubric/blob/master/Design%20Diagrams/User%20Diagrams-D0.png)
+
+Level 0 diagram shows 
+
+Level 1
+![](https://github.com/powermad80/web-rubric/blob/master/Design%20Diagrams/User%20Diagrams-D1.png)
+
+Level 2
+![](https://github.com/powermad80/web-rubric/blob/master/Design%20Diagrams/User%20Diagrams-D2.png)
