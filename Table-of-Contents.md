@@ -8,6 +8,6 @@
 |4. Tasks and Timeline                    |
 |5. PPT Slideshow                         |
 |6. Self Assessments                      |
-|7. Professional Biographies              |
+|[7. Professional Biographies](https://github.com/powermad80/web-rubric/wiki/Professional-Biographies)|
 |[8. Budget](https://github.com/powermad80/web-rubric/wiki/Budget)|
 |9. Appendix                              |
