@@ -14,8 +14,6 @@
 Level 0
 ![](https://github.com/powermad80/web-rubric/blob/master/Design%20Diagrams/User%20Diagrams-D0.png)
 
-Level 0 diagram shows 
-
 Level 1
 ![](https://github.com/powermad80/web-rubric/blob/master/Design%20Diagrams/User%20Diagrams-D1.png)
 
