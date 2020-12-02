@@ -10,4 +10,4 @@
 |6. Self Assessments                      |
 |[7. Professional Biographies](https://github.com/powermad80/web-rubric/wiki/Professional-Biographies)|
 |[8. Budget](https://github.com/powermad80/web-rubric/wiki/Budget)|
-|9. Appendix                              |
+|[9. Appendix](https://github.com/powermad80/web-rubric/wiki/Appendix)|
