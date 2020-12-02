@@ -3,7 +3,7 @@
 | Document                              |
 |---------------------------------------|
 |[1. Team Formation and Project Abstract](https://github.com/powermad80/web-rubric/wiki/Team-Names-and-Project-Abstract)|
-|2. Project Description                   |
+|[2. Project Description](https://github.com/powermad80/web-rubric/wiki/Project-Description)|
 |[3. User Stories and Design Diagrams](https://github.com/powermad80/web-rubric/wiki/User-Stories-and-Design-Diagrams)|
 |4. Tasks and Timeline                    |
 |5. PPT Slideshow                         |
