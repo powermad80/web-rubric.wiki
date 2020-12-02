@@ -1,5 +1,4 @@
-# Individual Capstone Assesment
-
+# Rohan Kapoor
 
 
 ### Senior Design Project
