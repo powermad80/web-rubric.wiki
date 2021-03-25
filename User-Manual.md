@@ -1,0 +1,1 @@
+https://github.com/powermad80/web-rubric/tree/master/User%20Manual
